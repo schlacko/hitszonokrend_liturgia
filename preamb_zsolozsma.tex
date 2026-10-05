@@ -1,0 +1,121 @@
+% Cimsorok szamozasanak kikapcsolasa
+\setcounter{secnumdepth}{-1}
+
+% betutipus
+\usepackage{fontspec}
+\setmainfont{Linux Libertine O} % Linux Libertine betutipus hasznalata
+\newfontfamily\litfont{liturgy.ttf}
+
+% Bekezdesek
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+
+% Nyelv beallitasa (latin)
+
+\usepackage{polyglossia}
+\setdefaultlanguage{latin} % Alapertelmezett nyelv latin
+\setotherlanguage{hungarian} % Masodlagos nyelv magyar
+
+% csomagok
+
+\usepackage{microtype} %mikrotipografia
+\usepackage{xcolor} %szinek
+\usepackage{lettrine} %inicialek
+\usepackage{gregoriotex} %gregoriotex
+\usepackage{multicol} %hasabok
+
+
+%==============================================================================
+% Stilusok
+%==============================================================================
+
+% Focim
+\newcommand{\titulus}[1]{%
+  \par
+  \vspace{1em}
+  \begin{center}
+    \Large\bfseries #1
+  \end{center}
+  \vspace{0.8em}
+}
+
+% Alcim
+\newcommand{\pars}[1]{%
+  \par
+  \vspace{0.8em}
+  \begin{center}
+    \large\bfseries #1
+  \end{center}
+  \vspace{0.5em}
+}
+
+% Kisebb cim
+\newcommand{\subpars}[1]{%
+  \par
+  \vspace{0.6em}
+  {\bfseries #1\par}
+  \vspace{0.3em}
+}
+
+% Rubrika
+\newcommand{\rubrica}[1]{%
+  \par
+  {\color{red}\footnotesize #1\par}
+  \smallskip
+}
+
+\newcommand{\V}{\textcolor{red}{\textbf{\litfont V.}}\ }
+\newcommand{\R}{\textcolor{red}{\textbf{\litfont R.}}\ }
+
+% Antifona
+\newcommand{\antiphona}[1]{%
+  \par
+  \medskip
+  \textbf{Ant.} #1\par
+  \smallskip
+}
+
+% Oratio
+\newcommand{\oratio}[1]{%
+  \par
+  \medskip
+  {\bfseries Oratio}\par
+  #1
+  \medskip
+}
+
+% Zsoltar cime
+\newcommand{\psalmus}[2]{%
+  \par
+  \vspace{0.8em}
+  \begin{center}
+    \bfseries Psalmus #1\\
+    \itshape #2
+  \end{center}
+  \vspace{0.4em}
+}
+
+% Himnusz cime
+\newcommand{\hymnus}[1]{%
+  \par
+  \vspace{0.8em}
+  \begin{center}
+    \bfseries Hymnus\\
+    \itshape #1
+  \end{center}
+  \vspace{0.4em}
+}
+
+\newcommand{\forditas}[1]{%
+  {\small\itshape (#1)}%
+}
+
+\newcommand{\initial}[2]{%
+  \lettrine[
+    lines=2,
+    lhang=.1,
+    findent=2pt,
+    nindent=0pt
+  ]{\color{red}\normalfont #1}{\normalfont #2}
+}
+
