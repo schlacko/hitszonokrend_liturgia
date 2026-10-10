@@ -63,15 +63,20 @@
   {\color{red}\footnotesize #1\par}
   \smallskip
 }
-
+% Versiculum
 \newcommand{\V}{\textcolor{red}{\textbf{\litfont V.}}\ }
+% Responsorium
 \newcommand{\R}{\textcolor{red}{\textbf{\litfont R.}}\ }
+% Kereszt
+\renewcommand{\k}{\GreDagger}
+% Asterix
+\renewcommand{\a}{\GreStar}
 
 % Antifona
 \newcommand{\antiphona}[1]{%
   \par
   \medskip
-  \textbf{Ant.} #1\par
+  \textbf{\textcolor{red}{Ant.}} #1\par
   \smallskip
 }
 
@@ -89,7 +94,7 @@
   \par
   \vspace{0.8em}
   \begin{center}
-    \bfseries Psalmus #1\\
+    \bfseries #1. Zsoltár\\
     \itshape #2
   \end{center}
   \vspace{0.4em}
@@ -100,7 +105,7 @@
   \par
   \vspace{0.8em}
   \begin{center}
-    \bfseries Hymnus\\
+    \bfseries Himnusz\\
     \itshape #1
   \end{center}
   \vspace{0.4em}
@@ -119,3 +124,26 @@
   ]{\color{red}\normalfont #1}{\normalfont #2}
 }
 
+% Kantikum (nev + eredet/alcim)
+\newcommand{\canticum}[2]{%
+  \par
+  \vspace{0.8em}
+  \begin{center}
+    {\color{red} #1}\\
+    {\itshape #2}
+  \end{center}
+  \vspace{0.5em}
+}
+
+% Zsoltar kornyezet
+\newenvironment{psalm}{%
+  \par\vspace{0.4em}%
+  \begingroup
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.2em}%
+  \obeylines % A forráskódbeli új sorok automatikusan új sorként jelennek meg
+  \def\p{\par\hangindent=2em\hangafter=0\hspace*{2em}\ignorespaces}%
+}{%
+  \endgroup
+  \par\vspace{0.4em}%
+}
