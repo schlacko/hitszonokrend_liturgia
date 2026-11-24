@@ -1,5 +1,0 @@
-@image{./66/lily-7e9c88fe-1}
-@image{./66/lily-7e9c88fe-2}
-@image{./66/lily-7e9c88fe-3}
-@image{./66/lily-7e9c88fe-4}
-@c eof
