@@ -63,3 +63,9 @@ A collection of LaTeX typesetting files, compiled PDFs (including print/booklet 
    ```
 
 4. Compile the desired `.tex` or `*_booklet.tex` file with your configured LaTeX/Gregorio engine (e.g., `lualatex` or `pdflatex` depending on the preamble setup; note that `autocompile` typically requires shell-escape enabled, such as `--shell-escape`).
+
+## Helpful Resources
+
+* [GregoBase](https://gregobase.selapa.net/) — Database of Gregorian chant scores in `gabc` format.
+* [jGabc Transcriber](https://bbloomf.github.io/jgabc/transcriber.html) — Interactive `gabc` score generator and editor.
+* [Fr. Innocent OP — Atelier](https://github.com/innocentop/atelier) — GitHub repository with dominican liturgical and chant typesetting resources.
