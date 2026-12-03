@@ -1,35 +1,34 @@
-% Cimsorok szamozasanak kikapcsolasa
+% Cimsorok szamozasanak kikapcsolasa - Disable numbering of section headings
 \setcounter{secnumdepth}{-1}
 
-% betutipus
+% betutipus - Font settings
 \usepackage{fontspec}
-\setmainfont{Linux Libertine O} % Linux Libertine betutipus hasznalata
+\setmainfont{Linux Libertine O} % Linux Libertine betutipus hasznalata - Use Linux Libertine font
 \newfontfamily\litfont{liturgy.ttf}
 
-% Bekezdesek
+% Bekezdesek - Paragraphs
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.4em}
 
-% Nyelv beallitasa (latin)
-
+% Nyelv beallitasa (latin) - Language settings (Latin)
 \usepackage{polyglossia}
-\setdefaultlanguage{latin} % Alapertelmezett nyelv latin
-\setotherlanguage{hungarian} % Masodlagos nyelv magyar
+\setdefaultlanguage{latin} % Alapertelmezett nyelv latin - Set Latin as the default language
+\setotherlanguage{hungarian} % Masodlagos nyelv magyar - Set Hungarian as the secondary language
 
-% csomagok
+% csomagok - Packages
 
-\usepackage{microtype} %mikrotipografia
-\usepackage{xcolor} %szinek
-\usepackage{lettrine} %inicialek
-\usepackage{gregoriotex} %gregoriotex
-\usepackage{multicol} %hasabok
-\usepackage{graphicx} %grafika kezeles
+\usepackage{microtype} %mikrotipografia - Microtypography
+\usepackage{xcolor} %szinek - Colors
+\usepackage{lettrine} %inicialek - Drop capitals
+\usepackage{gregoriotex} %gregoriotex - Gregorian chant typesetting
+\usepackage{multicol} %hasabok - Multiple columns
+\usepackage{graphicx} %grafika kezeles - Graphics handling
 
 %==============================================================================
-% Stilusok
+% Stilusok - Styles
 %==============================================================================
 
-% Focim
+% Focim - Main title
 \newcommand{\titulus}[1]{%
   \par
   \vspace{1em}
@@ -39,7 +38,7 @@
   \vspace{0.8em}
 }
 
-% Alcim
+% Alcim - Subtitle
 \newcommand{\pars}[1]{%
   \par
   \vspace{0.8em}
@@ -49,7 +48,7 @@
   \vspace{0.5em}
 }
 
-% Kisebb cim
+% Kisebb cim - Minor heading
 \newcommand{\subpars}[1]{%
   \par
   \vspace{0.6em}
@@ -57,22 +56,26 @@
   \vspace{0.3em}
 }
 
-% Rubrika
+% Rubrika - Rubric
 \newcommand{\rubrica}[1]{%
   \par
   {\color{red}\footnotesize #1\par}
   \smallskip
 }
-% Versiculum
+
+% Versiculum - Versicle
 \newcommand{\V}{\textcolor{red}{\textbf{\litfont V.}}\ }
-% Responsorium
+
+% Responsorium - Response
 \newcommand{\R}{\textcolor{red}{\textbf{\litfont R.}}\ }
-% Kereszt
+
+% Kereszt - Cross
 \renewcommand{\k}{\GreDagger}
-% Asterix
+
+% Asterix - Asterisk
 \renewcommand{\a}{\GreStar}
 
-% Antifona
+% Antifona - Antiphon
 \newcommand{\antiphona}[1]{%
   \par
   \medskip
@@ -80,7 +83,7 @@
   \smallskip
 }
 
-% Oratio
+% Oratio - Prayer
 \newcommand{\oratio}[1]{%
   \par
   \medskip
@@ -89,7 +92,7 @@
   \medskip
 }
 
-% Zsoltar cime
+% Zsoltar cime - Psalm title
 \newcommand{\psalmus}[2]{%
   \par
   \vspace{0.8em}
@@ -100,7 +103,7 @@
   \vspace{0.4em}
 }
 
-% Himnusz cime
+% Himnusz cime - Hymn title
 \newcommand{\hymnus}[1]{%
   \par
   \vspace{0.8em}
@@ -111,10 +114,12 @@
   \vspace{0.4em}
 }
 
+% Forditas - Translation
 \newcommand{\forditas}[1]{%
   {\small\itshape (#1)}%
 }
 
+% Iniciale - Drop capital
 \newcommand{\initial}[2]{%
   \lettrine[
     lines=2,
@@ -124,7 +129,7 @@
   ]{\color{red}\normalfont #1}{\normalfont #2}
 }
 
-% Kantikum (nev + eredet/alcim)
+% Kantikum (nev + eredet/alcim) - Canticle (name + source/subtitle)
 \newcommand{\canticum}[2]{%
   \par
   \vspace{0.8em}
@@ -135,13 +140,13 @@
   \vspace{0.5em}
 }
 
-% Zsoltar kornyezet
+% Zsoltar kornyezet - Psalm environment
 \newenvironment{psalm}{%
   \par\vspace{0.4em}%
   \begingroup
   \setlength{\parindent}{0pt}%
   \setlength{\parskip}{0.2em}%
-  \obeylines % A forráskódbeli új sorok automatikusan új sorként jelennek meg
+  \obeylines % A forráskódbeli új sorok automatikusan új sorként jelennek meg - Source code line breaks automatically create line breaks
   \def\p{\par\hangindent=2em\hangafter=0\hspace*{2em}\ignorespaces}%
 }{%
   \endgroup
